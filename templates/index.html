@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Movie Showcase</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Movie Showcase</h1>
+    <p>A small dynamic site that can pull movie data from a GitHub repo.</p>
+  </header>
+
+  <main>
+    <section class="gallery">
+      {% for m in movies %}
+      <article>
+        <h2>{{ m.title }}</h2>
+        <p><strong>Director:</strong> {{ m.director }}</p>
+        <p><strong>Year:</strong> {{ m.year }}</p>
+        <p>{{ m.description }}</p>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="about">
+      <h3>Data source</h3>
+      <p>Showing movies from: <code>{{ source }}</code></p>
+      <h4>How to provide your GitHub repo</h4>
+      <ol>
+        <li>Place a JSON file named <code>movies.json</code> at the root of your repo (main or master branch). The file should be an array of objects with keys: <code>title</code>, <code>director</code>, <code>year</code>, and <code>description</code>.</li>
+        <li>Open the app in your browser and pass the repo as a query parameter, for example:
+          <pre>/ ?repo=https://github.com/Mia0k/Hindi-Movie-download</pre>
+        </li>
+        <li>Or point directly to a raw JSON URL:
+          <pre>/ ?raw=https://raw.githubusercontent.com/OWNER/REPO/main/movies.json</pre>
+        </li>
+      </ol>
+      <p>If no repo is provided or the JSON cannot be fetched, the app shows a built-in sample list.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ — Movie demo</p>
+  </footer>
+</body>
+</html>
