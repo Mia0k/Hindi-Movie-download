@@ -1,4 +1,4 @@
-# Hindi-Movie-download (Python app)
+# Hindi-Movie-download and watch (Python app)
 
 This repository now contains a small Flask app that serves a movie showcase and can pull movie data from a GitHub repository.
 
