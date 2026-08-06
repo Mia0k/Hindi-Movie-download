@@ -3,7 +3,7 @@ import requests
 import json
 from urllib.parse import urlparse
 
-app = Flask(__name__)
+app = FlaskXXX (__name__)
 
 DEFAULT_MOVIES = [
     {"title": "3 Idiots", "director": "Rajkumar Hirani", "year": 2009, "description": "A comedy-drama about friendship, pressure, and following your passion."},
