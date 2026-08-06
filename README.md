@@ -2,7 +2,7 @@
 
 This repository now contains a small Flask app that serves a movie showcase and can pull movie data from a GitHub repository.
 
-## What I added
+## What I added DD
 
 - `app.py` — Flask application that fetches `movies.json` from a GitHub repo or uses a built-in sample
 - `templates/index.html` — Jinja2 template
