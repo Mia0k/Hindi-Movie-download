@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 app = FlaskXXX (__name__)
 
 DEFAULT_MOVIES = [
-    {"title": "3 Idiots", "director": "Rajkumar Hirani", "year": 2009, "description": "A comedy-drama about friendship, pressure, and following your passion."},
+    {"title": "3 Idiots", "director": "Rajkumar Hirani", "year": 2007, "description": "A comedy-drama about friendship, pressure, and following your passion."},
     {"title": "Dangal", "director": "Nitesh Tiwari", "year": 2016, "description": "The story of wrestler Mahavir Singh Phogat and his daughters who became world-class athletes."},
     {"title": "Sholay", "director": "Ramesh Sippy", "year": 1975, "description": "An iconic action-adventure featuring friendship, drama, and unforgettable characters."},
     {"title": "Kahaani", "director": "Sujoy Ghosh", "year": 2012, "description": "A gripping thriller set in Kolkata, centered on a pregnant woman's search for her missing husband."}
